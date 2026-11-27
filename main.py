@@ -51,6 +51,7 @@ def log_analyser(filepath):
     print(f"流量高峰段{top_1_hour}")
     print(f"次数{top_1_hour_count}")
     print(f"错误请求：{errors}次")
+    print(f"错误次数{errors}")
     print(f"错误率：{error_rate:.2f}%")
 
 if __name__ == "__main__":
